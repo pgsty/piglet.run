@@ -46,12 +46,12 @@ languages:
           weight: 20
           params:
             icon: fa-solid fa-book-open
-        - identifier: pigsty
-          name: Pigsty
-          url: https://pigsty.io/
-          weight: 30
+        - identifier: github
+          name: GitHub
+          url: https://github.com/pgsty/piglet.run
+          weight: 90
           params:
-            icon: fa-solid fa-database
+            icon: fa-brands fa-github
 
   zh:
     label: 简体中文
@@ -70,12 +70,12 @@ languages:
           weight: 20
           params:
             icon: fa-solid fa-book-open
-        - identifier: pigsty
-          name: Pigsty
-          url: https://pigsty.cc/
-          weight: 30
+        - identifier: github
+          name: GitHub
+          url: https://github.com/pgsty/piglet.run
+          weight: 90
           params:
-            icon: fa-solid fa-database
+            icon: fa-brands fa-github
 
 #=======================================#
 # Taxonomies, markup, and outputs
