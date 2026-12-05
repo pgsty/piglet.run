@@ -18,7 +18,7 @@ services:
     ID: G-W57GPGG6XX
 
 #=======================================#
-# Oink 1.5.1
+# Oink 1.9.0
 #=======================================#
 module:
   proxy: direct
@@ -162,7 +162,7 @@ params:
   ui:
     compare: true
     preset: paper
-    preset_menu: [paper, slate, ink, terminal]
+    preset_menu: [paper, slate, github, ink, news, terminal]
     quick_links: [docs]
     breadcrumb: true
     section_index: cards
